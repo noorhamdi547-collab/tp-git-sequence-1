@@ -1,7 +1,7 @@
-#include <iostream>
+#include  "fonction-bienvenue.h"
 int main()
  {
 
-std::cout << "benvenue le monde !" << std::end1;      
+afficherBienvenue();      
 return 0;
 }
